@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdallah Sayed — AI & Instructor</title>
+  <meta name="description" content="Portfolio of Abdallah Sayed, Artificial Intelligence student, coding instructor, and data enthusiast." />
+  <meta name="theme-color" content="#080812" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">AS<span>.</span></a>
+      <ul id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button id="menuBtn" aria-label="menu">
+        <i class="fas fa-bars" id="menuIcon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <section id="home" class="hero">
+
+    <!-- Background particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Left blob / right blob -->
+    <div class="blob blob-l"></div>
+    <div class="blob blob-r"></div>
+
+    <div class="hero-wrap">
+
+      <!-- TEXT SIDE -->
+      <div class="hero-text">
+        <div class="chip"><span class="pulse"></span> Open to opportunities</div>
+
+        <h1>
+          Hey, I'm<br/>
+          <span class="name-line">Abdallah<em> Sayed</em></span>
+        </h1>
+
+        <div class="typerow">
+          <span class="type-label" id="typeText">AI Student</span>
+          <span class="type-cursor">|</span>
+        </div>
+
+        <p class="hero-p">
+          Passionate about Artificial Intelligence, Machine Learning &amp; NLP —
+          and turning complex tech into <strong>engaging learning experiences</strong>
+          for the next generation.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#experience" class="btn-main">
+            <span>View My Work</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn-ghost">
+            <i class="fas fa-paper-plane"></i>
+            <span>Say Hello</span>
+          </a>
+        </div>
+
+        <div class="hero-nums">
+          <div class="num-item">
+            <strong class="count" data-to="100" data-suffix="+">100+</strong>
+            <small>Sessions taught</small>
+          </div>
+          <div class="num-sep"></div>
+          <div class="num-item">
+            <strong class="count" data-to="3">3</strong>
+            <small>Organizations</small>
+          </div>
+          <div class="num-sep"></div>
+          <div class="num-item">
+            <strong class="count" data-to="3.2" data-float="1">3.2</strong>
+            <small>GPA</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-photo-side">
+        <div class="photo-frame">
+          <div class="photo-ring r1"></div>
+          <div class="photo-ring r2"></div>
+          <div class="photo-glow"></div>
+          <div class="photo-circle">
+            <img id="heroImg" src="photo-cropped.jpeg" alt="Abdallah Sayed"
+                 onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';" />
+            <div id="photoFallback" class="photo-fallback">
+              <div class="fallback-initials">AS</div>
+            </div>
+          </div>
+          <!-- floating chips -->
+          <div class="chip-float cf1"><i class="fas fa-brain"></i> AI & ML</div>
+          <div class="chip-float cf2"><i class="fab fa-python"></i> Python</div>
+          <div class="chip-float cf3"><i class="fas fa-chalkboard-teacher"></i> Instructor</div>
+        </div>
+      </div>
+
+    </div><!-- /hero-wrap -->
+
+    <div class="scroll-hint">
+      <div class="sh-track"><div class="sh-dot"></div></div>
+      <span>scroll</span>
+    </div>
+
+  </section>
+
+  <!-- ══ ABOUT ══ -->
+  <section id="about" class="section sec-about">
+    <div class="container">
+      <div class="sec-label">About Me</div>
+      <h2 class="sec-h2">Who Am I?</h2>
+
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <p>I'm an <mark>Artificial Intelligence student</mark> at Benha University and a <mark>programming instructor</mark> with hands-on experience teaching coding and problem-solving to children and teenagers across different age groups.</p>
+          <p>I combine practical technical work in <mark>data analysis, machine learning, deep learning, and NLP</mark> using Python, SQL, and Excel with structured instruction — turning technical concepts into easy-to-follow learning experiences.</p>
+
+          <ul class="info-list">
+            <li><i class="fas fa-map-marker-alt"></i><span>Benha, Qalyobia, Egypt</span></li>
+            <li><i class="fas fa-graduation-cap"></i><span>Benha University — AI Faculty</span></li>
+            <li><i class="fas fa-envelope"></i><span>abdallah.sayed8888889@gmail.com</span></li>
+            <li><i class="fas fa-phone"></i><span>+20 115 625 1276</span></li>
+          </ul>
+
+          <div class="about-actions">
+            <a href="https://linkedin.com/in/abdallah-sayed-04b8242b2" target="_blank" class="pill-link">
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://github.com/abdallah597" target="_blank" class="pill-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="about-card reveal" style="--d:0s">
+            <div class="ac-icon" style="--c:#6366f1,#8b5cf6"><i class="fas fa-robot"></i></div>
+            <h4>AI & ML</h4>
+            <p>Machine Learning, Deep Learning, NLP — building intelligent systems from data.</p>
+          </div>
+          <div class="about-card reveal" style="--d:.1s">
+            <div class="ac-icon" style="--c:#06b6d4,#3b82f6"><i class="fas fa-chalkboard-teacher"></i></div>
+            <h4>Teaching</h4>
+            <p>Making complex concepts simple and engaging for learners of all ages.</p>
+          </div>
+          <div class="about-card reveal" style="--d:.2s">
+            <div class="ac-icon" style="--c:#f59e0b,#ef4444"><i class="fas fa-chart-line"></i></div>
+            <h4>Data Analysis</h4>
+            <p>Extracting insights from data using Python, SQL, and Excel.</p>
+          </div>
+          <div class="about-card reveal" style="--d:.3s">
+            <div class="ac-icon" style="--c:#10b981,#059669"><i class="fas fa-users"></i></div>
+            <h4>Community</h4>
+            <p>Active in tech communities, fostering collaboration and growth.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SKILLS ══ -->
+  <section id="skills" class="section sec-dark">
+    <div class="container">
+      <div class="sec-label">Tech Stack</div>
+      <h2 class="sec-h2">Skills &amp; Tools</h2>
+
+      <div class="skills-wrap">
+
+        <div class="skill-box reveal">
+          <div class="sb-head">
+            <div class="sb-icon"><i class="fas fa-brain"></i></div>
+            <h4>AI &amp; Machine Learning</h4>
+          </div>
+          <div class="tags">
+            <span>Machine Learning</span><span>Deep Learning</span>
+            <span>NLP</span><span>Neural Networks</span><span>Computer Vision</span>
+          </div>
+        </div>
+
+        <div class="skill-box reveal" style="--d:.1s">
+          <div class="sb-head">
+            <div class="sb-icon"><i class="fas fa-code"></i></div>
+            <h4>Programming</h4>
+          </div>
+          <div class="tags">
+            <span>Python</span><span>SQL</span>
+            <span>Data Structures</span><span>Algorithms</span><span>OOP</span>
+          </div>
+        </div>
+
+        <div class="skill-box reveal" style="--d:.2s">
+          <div class="sb-head">
+            <div class="sb-icon"><i class="fas fa-layer-group"></i></div>
+            <h4>Libraries &amp; Tools</h4>
+          </div>
+          <div class="tags">
+            <span>NumPy</span><span>Pandas</span><span>Scikit-learn</span>
+            <span>TensorFlow</span><span>Matplotlib</span><span>Excel</span>
+          </div>
+        </div>
+
+        <div class="skill-box reveal" style="--d:.3s">
+          <div class="sb-head">
+            <div class="sb-icon"><i class="fas fa-comments"></i></div>
+            <h4>Soft Skills</h4>
+          </div>
+          <div class="tags">
+            <span>Instruction</span><span>Curriculum Design</span>
+            <span>Communication</span><span>Problem Solving</span><span>Adaptability</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ EXPERIENCE ══ -->
+  <section id="experience" class="section sec-about">
+    <div class="container">
+      <div class="sec-label">Work</div>
+      <h2 class="sec-h2">Experience</h2>
+
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-left">
+            <div class="tl-dot"><i class="fas fa-laptop-code"></i></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div>
+                <h3>Instructor</h3>
+                <span class="tl-org">iSchool — DEMI &amp; DECI Programs, MCIT</span>
+              </div>
+              <span class="tl-date">2026</span>
+            </div>
+            <ul>
+              <li>Delivered over <strong>100 interactive programming sessions</strong> for students aged 9–17 within national digital initiatives.</li>
+              <li>Guided learners through core coding logic, hands-on exercises, and practical mini-projects.</li>
+              <li>Adapted explanations to different skill levels so every student progressed effectively.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Python</span><span>Coding Education</span><span>MCIT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal" style="--d:.15s">
+          <div class="tl-left">
+            <div class="tl-dot"><i class="fas fa-chalkboard-teacher"></i></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div>
+                <h3>Coding Instructor</h3>
+                <span class="tl-org">Stemate</span>
+              </div>
+              <span class="tl-date">Sep 2026</span>
+            </div>
+            <ul>
+              <li>Taught programming fundamentals to children and teenagers aged <strong>6–18</strong>.</li>
+              <li>Focused on building logical thinking, structured problem-solving, and confidence in debugging code.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Fundamentals</span><span>Youth Education</span><span>Debugging</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal" style="--d:.3s">
+          <div class="tl-left">
+            <div class="tl-dot"><i class="fab fa-google"></i></div>
+          </div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div>
+                <h3>Technical Instructor</h3>
+                <span class="tl-org">Google Developer Groups (GDG)</span>
+              </div>
+              <span class="tl-date">2025</span>
+            </div>
+            <ul>
+              <li>Broke down technical concepts into clear, accessible ideas during community sessions.</li>
+              <li>Assisted learners with practical tasks and troubleshooting, fostering a <strong>collaborative atmosphere</strong>.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Workshops</span><span>Community</span><span>GDG</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ EDUCATION ══ -->
+  <section id="education" class="section sec-dark">
+    <div class="container">
+      <div class="sec-label">Academic</div>
+      <h2 class="sec-h2">Education</h2>
+
+      <div class="edu-card reveal">
+        <div class="edu-badge"><i class="fas fa-graduation-cap"></i></div>
+        <div class="edu-body">
+          <div class="edu-top">
+            <div>
+              <h3>B.Sc. Artificial Intelligence</h3>
+              <p class="edu-uni">Faculty of Computers &amp; Artificial Intelligence — Benha University</p>
+            </div>
+            <div class="edu-pills">
+              <span class="epill"><i class="fas fa-calendar-alt"></i> Expected 2027</span>
+              <span class="epill gold"><i class="fas fa-star"></i> GPA 3.2</span>
+            </div>
+          </div>
+          <p class="edu-desc">Building a strong foundation in AI, data-driven problem solving, and software engineering. Coursework covers Machine Learning, Deep Learning, NLP, Data Structures, Algorithms, and more.</p>
+          <div class="tags">
+            <span>Artificial Intelligence</span><span>Machine Learning</span>
+            <span>Deep Learning</span><span>NLP</span><span>Data Science</span><span>Algorithms</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section id="contact" class="section sec-about">
+    <div class="container">
+      <div class="sec-label">Get In Touch</div>
+      <h2 class="sec-h2">Let's Connect</h2>
+      <p class="sec-sub">Have a project, collaboration, or just want to say hi? Always open to new opportunities.</p>
+
+      <div class="contact-wrap">
+
+        <div class="contact-left reveal">
+          <div class="ci">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span>Email</span>
+              <a href="mailto:abdallah.sayed8888889@gmail.com">abdallah.sayed8888889@gmail.com</a>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <span>Phone</span>
+              <a href="tel:+201156251276">+20 115 625 1276</a>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span>Location</span>
+              <p>Benha, Qalyobia, Egypt</p>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="https://linkedin.com/in/abdallah-sayed-04b8242b2" target="_blank" class="soc-btn">
+              <i class="fab fa-linkedin"></i><span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/abdallah597" target="_blank" class="soc-btn">
+              <i class="fab fa-github"></i><span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" style="--d:.15s">
+          <div class="fg"><input type="text" name="name" placeholder="Your Name" required /></div>
+          <div class="fg"><input type="email" name="email" placeholder="Your Email" required /></div>
+          <div class="fg"><input type="text" name="subject" placeholder="Subject" /></div>
+          <div class="fg"><textarea name="message" rows="5" placeholder="Your Message" required></textarea></div>
+          <button type="submit" class="btn-main w100">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="container">
+      <div class="foot-inner">
+        <span class="logo">AS<span>.</span></span>
+        <p>Designed &amp; Built with <span class="hrt">♥</span> by Abdallah Sayed</p>
+        <div class="foot-socials">
+          <a href="https://linkedin.com/in/abdallah-sayed-04b8242b2" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/abdallah597" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:abdallah.sayed8888889@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
